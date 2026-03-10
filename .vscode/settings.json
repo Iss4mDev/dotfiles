@@ -1,0 +1,20 @@
+{
+    "editor.fontSize": 14,
+    "editor.fontFamily": "'JetBrains Mono', monospace",
+    "editor.formatOnSave": true,
+    "workbench.colorTheme": "GitHub Dark Default",
+    "terminal.integrated.fontFamily": "JetBrains Mono",
+    "files.exclude": {
+        "**/.git": true,
+        "**/.DS_Store": true,
+        "**/__pycache__": true
+    },
+    "python.linting.enabled": true,
+    "editor.inlineSuggest.enabled": true,
+    "github.copilot.enable": {
+        "*": true,
+        "plaintext": false,
+        "markdown": true,
+        "scminput": false
+    }
+}
