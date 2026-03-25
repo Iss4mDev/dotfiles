@@ -1,0 +1,10 @@
+{
+    "recommendations": [
+        "ms-python.python",
+        "GitHub.copilot",
+        "GitHub.copilot-chat",
+        "esbenp.prettier-vscode",
+        "formulahendry.code-runner",
+        "christian-kohler.path-intellisense"
+    ]
+}
